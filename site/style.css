@@ -83,7 +83,7 @@ h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 @media (max-width: 920px) {
   body { display: block; padding: 0 max(20px, calc(50vw - 20rem)) }
   header { display: contents; text-align: left }
-  h1 { padding-top: 36px; font-size: 2.1rem; text-align: right }
+  h1 { padding-top: 36px; font-size: min(3.15rem, calc((100vw - 40px) / 6.2)); text-align: right } /* the second value stops it overflowing very narrow phones */
   nav { position: sticky; top: 0; z-index: 1; flex-direction: row; justify-content: flex-end; gap: 22px; margin: 10px 0 0; padding: 6px 0; background: #fff; border-bottom: 1px solid var(--line) }
   nav a { padding: 10px 0 }
   main { padding: 45px 0 80px }
@@ -92,7 +92,7 @@ h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 }
 @media (max-width: 460px) {
   body { font-size: 16px }
-  nav { gap: 0; justify-content: space-between; font-size: 14.5px }
+  nav { gap: 0; justify-content: space-between; font-size: min(14.5px, 4.03vw); white-space: nowrap }
   .year article { display: block }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }
